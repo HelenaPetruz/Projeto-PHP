@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.fundo {
+    background-color: #eadac0;
+    height: 100%;
+}
+
+
+[data-bs-theme="blue"] {
+    --bs-body-color: var(--bs-white);
+    --bs-body-color-rgb: #{to-rgb($white)};
+    --bs-body-bg: var(--bs-blue);
+    --bs-body-bg-rgb: #{to-rgb($blue)};
+    --bs-tertiary-bg: #{$blue-600};
+    .dropdown-menu
+
+{
+    --bs-dropdown-bg: #{mix($blue-500, $blue-600)};
+    --bs-dropdown-link-active-bg: #{$blue-700};
+}
+
+.btn-secondary {
+    --bs-btn-bg: #{mix($gray-600, $blue-400, .5)};
+    --bs-btn-border-color: #{rgba($white, .25)};
+    --bs-btn-hover-bg: #{darken(mix($gray-600, $blue-400, .5), 5%)};
+    --bs-btn-hover-border-color: #{rgba($white, .25)};
+    --bs-btn-active-bg: #{darken(mix($gray-600, $blue-400, .5), 10%)};
+    --bs-btn-active-border-color: #{rgba($white, .5)};
+    --bs-btn-focus-border-color: #{rgba($white, .5)};
+    --bs-btn-focus-box-shadow: 0 0 0 .25rem rgba(255, 255, 255, .2);
+}
+
+}
+
+#titulo {
+    font-family: "Bree Serif", serif;
+    font-weight: 400;
+    font-size: 50px;
+    font-style: normal;
+    color: #3f1503;
+    text-shadow: 1px 1px #eadac0, 2px 2px #ae7a47;
+    text-align: center;
+}
+
+#subtitulo {
+    font-family: "Bree Serif", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #3f1503;
+    text-align: center;
+}
+
+body {
+    font-family: "Josefin Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    /*margin: 0;*/
+    background-repeat: no-repeat;
+    background-position: left center;
+    overflow-x: hidden;
+}
+
+.myContainer {
+    background-color: #eadac0;
+    padding: 5%;
+    width: 100%;
+}
+
+.fundoHistoria {
+    background-color: rgb(197, 155, 114); /*nova cor*/
+    padding: 3%;
+    margin-right: 6%;
+    margin-left: 6%;
+}
+
+.texto {
+    padding: 2%;
+    text-align: justify;
+    font-family: "Josefin Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+
+input[type="button"] {
+    background-color: #740005;
+    font-family: "Josefin Sans", sans-serif;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    border-color: #740005;
+}
+
+input[type="submit"] {
+    background-color: #740005;
+    font-family: "Josefin Sans", sans-serif;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    border-color: #740005;
+}
+
+    input[type="button"]:hover {
+        background-color: #740005;
+        color: white;
+        padding: 11px;
+        border-radius: 10px;
+        border-color: #740005;
+    }
+
+p {
+    font-family: "Josefin Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    /*margin: 0;*/
+    background-repeat: no-repeat;
+    background-position: left center;
+}
+
+.card p {
+    height: 60px;
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+
+.card img {
+    height: 300px;
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+
+
+.card {
+    margin-top: 20px;
+    margin-bottom: 50px;
+    margin-left: 50px;
+}
+
+.progress {
+    margin-top: 20px;
+    margin-bottom: 50px;
+    margin-left: 50px;
+}
+
+#imagens {
+    margin: 3%;
+}
+
+.img-thumbnail {
+    background-color: rgb(197, 155, 114);
+}
+
+#espaco{
+    margin-bottom: 3%;
+}
+
+#rodape {
+    background-color: rgb(197, 155, 114);
+    padding: 2%;
+    margin-top: 5%;
+    margin-bottom:0%;
+}
+
+#formulario {
+    margin: 2%;
+    background-color: rgb(197, 155, 114);
+    padding: 3%;
+    border-radius: 20px;
+}
+
+#perguntas{
+    margin:2%;
+}
+
+.fonte {
+    text-align: justify;
+    font-family: "Josefin Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.margem{
+    padding-right: 2%;
+    padding-left: 2%;
+}
+
+    

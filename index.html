@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, inicial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="shortcut icon" href="imagens/icone.ico" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <title>  La Panetteria Famiglia Leone </title>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg" style="background-color: #ae7a47;" data-bs-theme="blue" id="subtitulo">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="imagens/logo-sem-fundo.png" alt="Logo" width="100" height="100" class="d-inline-block align-text-top">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contato.html">Contato</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sobreNos.html">Sobre nós</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="franqueado.html">Seja um franqueado</a>
+                    </li>
+                    <li class="nav-item">
+                        <h4> <i class="bi bi-cart3"></i></h4>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid myContainer" id="titulo">
+        La Panetteria Famiglia Leone
+    </div>
+
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="imagens/tiramisu.jpg" class="d-block w-90 img-fluid mx-auto" alt="..." height="500">
+            </div>
+            <div class="carousel-item">
+                <img src="imagens/promoção.png" class="d-block w-90 img-fluid mx-auto" alt="..." height="500">
+            </div>
+            <div class="carousel-item">
+                <img src="imagens/CaféDaPadaria.jpg" class="d-block w-90 img-fluid mx-auto" alt="..." height="500">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <h1 id="subtitulo"> Nossos produtos</h1>
+
+
+    <div class="row">
+        <div class="col-md-6 col-lg-3 col-sm-12">
+            <div class="card" style="width: 18rem;">
+                <img src="imagens/tiramisu.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="imagens/card-title" id="subtitulo">Tiramisu</h5>
+                    <p class="card-text">R$: 20,00</p>
+                    <input type="button" value="Comprar" onclick="alert('Produto adicionado ao carrinho!!');">
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-sm-12 col-lg-3">
+            <div class="card" style="width: 18rem;">
+                <img src="imagens/pannacotta.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" id="subtitulo">Panna Cotta</h5>
+                    <p class="card-text">R$: 20,00</p>
+                    <input type="button" value="Comprar" onclick="alert('Produto adicionado ao carrinho!!');">
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-sm-12 col-lg-3">
+            <div class="card" style="width: 18rem;">
+                <img src="imagens/Cannolisiciliani.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" id="subtitulo">Cannoli Siciliani</h5>
+                    <p class="card-text">R$: 20,00</p>
+                    <input type="button" value="Comprar" onclick="alert('Produto adicionado ao carrinho!!');">
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-sm-12 col-lg-3">
+            <div class="card" style="width: 18rem;">
+                <img src="imagens/Pastieranapolitana.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" id="subtitulo">Pastiera Napolitana</h5>
+                    <p class="card-text">R$: 20,00</p>
+                    <input type="button" value="Comprar" onclick="alert('Produto adicionado ao carrinho!!');">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6 col-sm-12 col-lg-3">
+            <div class="card" style="width: 18rem;">
+                <img src="imagens/Negroni.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="imagens/card-title" id="subtitulo">Negroni</h5>
+                    <p class="card-text">R$: 20,00</p>
+                    <input type="button" value="Comprar" onclick="alert('Produto adicionado ao carrinho!!');">
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-sm-12 col-lg-3">
+            <div class="card" style="width: 18rem;">
+                <img src="imagens/Limoncello.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" id="subtitulo">Limoncello</h5>
+                    <p class="card-text">R$: 20,00</p>
+                    <input type="button" value="Comprar" onclick="alert('Produto adicionado ao carrinho!!');">
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-sm-12 col-lg-3">
+            <div class="card" style="width: 18rem;">
+                <img src="imagens/Amaro.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" id="subtitulo">Amaro</h5>
+                    <p class="card-text">R$: 20,00</p>
+                    <input type="button" value="Comprar" onclick="alert('Produto adicionado ao carrinho!!');">
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-sm-12 col-lg-3">
+            <div class="card" style="width: 18rem;">
+                <img src="imagens/OrangeSpritz.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" id="subtitulo">Orange Spritz</h5>
+                    <p class="card-text">R$: 20,00</p>
+                    <input type="button" value="Comprar" onclick="alert('Produto adicionado ao carrinho!!');">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="row">
+        <div class="col-md-6 col-sm-12 col-lg-3">
+            <div class="card" style="width: 18rem;">
+                <img src="imagens/focaccia.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="imagens/card-title" id="subtitulo">Focaccia</h5>
+                    <p class="card-text">R$: 20,00</p>
+                    <input type="button" value="Comprar" onclick="alert('Produto adicionado ao carrinho!!');">
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-sm-12 col-lg-3">
+            <div class="card" style="width: 18rem;">
+                <img src="imagens/tramezzino.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" id="subtitulo">Tramezzino</h5>
+                    <p class="card-text">R$: 20,00</p>
+                    <input type="button" value="Comprar" onclick="alert('Produto adicionado ao carrinho!!');">
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-sm-12 col-lg-3">
+            <div class="card" style="width: 18rem;">
+                <img src="imagens/Arancini.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" id="subtitulo">Arancini</h5>
+                    <p class="card-text">R$: 20,00</p>
+                    <input type="button" value="Comprar" onclick="alert('Produto adicionado ao carrinho!!');">
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-sm-12 col-lg-3">
+            <div class="card" style="width: 18rem;">
+                <img src="imagens/Piadina.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" id="subtitulo">Piadina</h5>
+                    <p class="card-text">R$: 20,00</p>
+                    <input type="button" value="Comprar" onclick="alert('Produto adicionado ao carrinho!!');">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="row">
+        <div class="col-md-6 col-sm-12 col-lg-3">
+            <div class="card" style="width: 18rem;">
+                <img src="imagens/queijo.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="imagens/card-title" id="subtitulo">Queijo</h5>
+                    <p class="card-text">R$: 20,00</p>
+                    <input type="button" value="Comprar" onclick="alert('Produto adicionado ao carrinho!!');">
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-sm-12 col-lg-3">
+            <div class="card" style="width: 18rem;">
+                <img src="imagens/coca.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" id="subtitulo">Coca-Cola</h5>
+                    <p class="card-text">R$: 20,00</p>
+                    <input type="button" value="Comprar" onclick="alert('Produto adicionado ao carrinho!!');">
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-sm-12 col-lg-3">
+            <div class="card" style="width: 18rem;">
+                <img src="imagens/molho.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" id="subtitulo">Molho Pomodoro</h5>
+                    <p class="card-text">R$: 20,00</p>
+                    <input type="button" value="Comprar" onclick="alert('Produto adicionado ao carrinho!!');">
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-sm-12 col-lg-3">
+            <div class="card" style="width: 18rem;">
+                <img src="imagens/iogurte.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title" id="subtitulo">Iogurte</h5>
+                    <p class="card-text">R$: 20,00</p>
+                    <input type="button" value="Comprar" onclick="alert('Produto adicionado ao carrinho!!');">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!--  RODAPE  -->
+    <footer id="rodape">
+        <br>
+        <p>
+            Nosso maior diferencial é a qualidade e variedade de produtos que produzimos com muito carinho e dedicação. Venha nos conhecer!<br>
+            <br>
+            Via delle Muratte 8, 00118 Roma Itália<br>
+            Email: lapanetteriafamiglialeone@gmail.com<br>
+            Instagram: @lapanetteriafamiglialeone<br>
+            Whatsapp: 33471043<br>
+        </p>
+    </footer>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
